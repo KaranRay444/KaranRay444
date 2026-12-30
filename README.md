@@ -1,11 +1,6 @@
 # Hi, I'm Karan Rajbhar 👋
 
-**Backend developer building with Node.js & MongoDB.**
-Data Analyst by day — SQL, BigQuery. Surat, India.
+**Backend Developer | Data Analytics**
 
-- 🔭 Building backend & full-stack products for Indian small businesses
-- 🛠️ Node.js · Express · MongoDB · Postgres · REST APIs
-- 📊 SQL · BigQuery · Looker Studio
-- 🌐 Portfolio: [karanrajbhar.in](https://karanrajbhar.in)
-- ✍️ Writing: [dev.to/karanray444](https://dev.to/karanray444)
-- 📫 karanrajbhar.web@gmail.com
+- 🌐 [karanrajbhar.in](https://karanrajbhar.in)
+- ✍️ [dev.to/karanray444](https://dev.to/karanray444)
